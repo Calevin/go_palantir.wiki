@@ -17,7 +17,7 @@ go build -o palantir main.go
 │   ├── controller.go  // Funciones para parsear Controllers.
 │   └── service.go     // Funciones para parsear Services.
 └── storage
-    ├── sqlite.go      // Implementación para almacenar en SQLite.
-    ├── csv.go         // Exportación a CSV.
-    └── html.go        // Exportación a HTML.
+    ├── controllerToSqlite.go      // Implementación para almacenar en SQLite.
+    ├── controllerToCsv.go         // Exportación a CSV.
+    └── controllerToHtml.go        // Exportación a HTML.
 ```
